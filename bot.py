@@ -4,7 +4,7 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 import telebot
 from telebot import types
 
-BOT_TOKEN = "9013561257:AAHWO8MVnCfjiDB5q5Fb2VvxsfjCbx9KF04"
+BOT_TOKEN = "9013561257:AAHwCAKWS5SDrqyN94AjkWL8T4Ba25LEafk"
 ADMIN_CHAT_ID = 1071056669
 MANAGER_USERNAME = "YABUJINN"
 
