@@ -1,11 +1,16 @@
-
 {
-"hoodie": {
-"title": "Худи southpole 2000-s",
-"price": "4 500 ₽",
-"sizes": ["M", "L", "XL"],
-"desc": "Плотный футер, оверсайз-крой, архивный принт.",
-"photo": "https://raw.githubusercontent.com/ilyashipy-dot/croix-rouge-bot/main/IMG_4488.jpeg"
+  "hoodie": {
+    "title": "Худи Southpole 2000-s",
+    "price": "4 500 ₽",
+    "sizes": ["M", "L", "XL"],
+    "desc": "Плотный футер, оверсайз-крой, архивный принт.",
+    "photo": "https://raw.githubusercontent.com/ilyashipy-dot/croix-rouge-bot/main/IMG_4488.jpeg"
+  },
+  "hoodie_2": {
+    "title": "Худи CROIX archive",
+    "price": "4 500 ₽",
+    "sizes": ["M", "L", "XL"],
+    "desc": "Второй вариант из архива, плотный хлопок.",
+    "photo": "https://raw.githubusercontent.com/ilyashipy-dot/croix-rouge-bot/main/IMG_4489.jpeg"
+  }
 }
-}
-
